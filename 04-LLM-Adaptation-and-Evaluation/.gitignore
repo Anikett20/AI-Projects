@@ -1,0 +1,11 @@
+.venv/
+.python/
+.cache/
+.tmp/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+models/
+*.log
+*.part
+*.pyc

@@ -1,0 +1,109 @@
+{
+  "validation": {
+    "Logistic": {
+      "precision": 0.8936170212765957,
+      "recall": 0.42857142857142855,
+      "f1": 0.5793103448275863,
+      "ap": 0.7820816336788767,
+      "matrix": [
+        [
+          524,
+          5
+        ],
+        [
+          56,
+          42
+        ]
+      ]
+    },
+    "Tree": {
+      "precision": 0.9193548387096774,
+      "recall": 0.5816326530612245,
+      "f1": 0.7125,
+      "ap": 0.7501186256656375,
+      "matrix": [
+        [
+          524,
+          5
+        ],
+        [
+          41,
+          57
+        ]
+      ]
+    },
+    "Forest": {
+      "precision": 0.9054054054054054,
+      "recall": 0.6836734693877551,
+      "f1": 0.7790697674418605,
+      "ap": 0.9156520891643732,
+      "matrix": [
+        [
+          522,
+          7
+        ],
+        [
+          31,
+          67
+        ]
+      ]
+    }
+  },
+  "winner": "Forest",
+  "test": {
+    "precision": 0.7682926829268293,
+    "recall": 0.6363636363636364,
+    "f1": 0.6961325966850829,
+    "ap": 0.8444122538085908,
+    "matrix": [
+      [
+        513,
+        19
+      ],
+      [
+        36,
+        63
+      ]
+    ]
+  },
+  "segments": [
+    {
+      "complains": 0,
+      "customers": 1743,
+      "lost": 173,
+      "rate": 0.09925415949512335
+    },
+    {
+      "complains": 1,
+      "customers": 149,
+      "lost": 125,
+      "rate": 0.8389261744966443
+    }
+  ],
+  "splits": {
+    "test": {
+      "size": 631,
+      "sum": 99
+    },
+    "train": {
+      "size": 1892,
+      "sum": 298
+    },
+    "validation": {
+      "size": 627,
+      "sum": 98
+    }
+  },
+  "profiles": 2785,
+  "example": {
+    "call_failure": 0,
+    "complains": 0,
+    "subscription_length": 39,
+    "charge_amount": 0,
+    "seconds_of_use": 318,
+    "frequency_of_use": 5,
+    "frequency_of_sms": 7,
+    "distinct_called_numbers": 4,
+    "tariff_plan": 1
+  }
+}

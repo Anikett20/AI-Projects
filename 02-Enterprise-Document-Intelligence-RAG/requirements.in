@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pypdf
+fpdf2
+numpy
+onnxruntime
+tokenizers==0.22.2
+httpx
+pytest
+ruff
+playwright

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relay · Evaluation console</title>
+<link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script>
+</head>
+<body>
+<aside>
+  <header><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path fill="#c0f696" d="M3 24V9l8-5v15l7-4V2l11 7v14l-11 6v-9l-7 5z"/></svg>Relay <small>v1.0</small></header>
+  <nav aria-label="Workspace">
+    <button data-tab="runs"><svg viewBox="0 0 24 24"><path d="M3 4h7v7H3zm11 0h7v7h-7zM3 15h7v6H3zm11 0h7v6h-7z"/></svg>Runs</button>
+    <button data-tab="compare"><svg viewBox="0 0 24 24"><path d="M4 7h16l-4-4m4 14H4l4 4M4 5v4m16 6v4"/></svg>Compare</button>
+    <button data-tab="suites"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg>Datasets</button>
+    <button data-tab="audit"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6m2-3v6l4 2"/></svg>Audit log</button>
+  </nav>
+  <div id="history"></div><footer id="health">Checking local worker</footer>
+</aside>
+<section>
+  <div class="top"><span>Workspace　 /　 <b id="crumb">Runs</b></span><button id="launch" class="primary">＋ New run</button></div>
+  <div id="alert" role="alert" hidden></div>
+  <main id="view">Reading local runs…</main>
+</section>
+<dialog id="new">
+  <div class="row"><h2>New evaluation</h2><button id="close" aria-label="Close">×</button></div>
+  <form id="start">
+    <label>Dataset<select name="suite" required></select></label>
+    <label>Target<select name="target"><option value="guarded">Guarded rules</option><option value="lexical">Lexical baseline</option><option value="qwen">Qwen 0.5B · CPU</option></select></label>
+    <p id="hint"></p>
+    <div class="pair"><label>Population<select name="cohort"><option value="all">Entire dataset</option><option value="sample">Fixed sample</option></select></label>
+    <label>Workload<select name="kind"><option value="all">All types</option><option value="rag">RAG only</option><option value="agent">Agents only</option></select></label></div>
+    <div class="three">
+      <label>Top k<input name="k" type="number" min="1" max="3" value="2" required></label>
+      <label>Retries<input name="retries" type="number" min="0" max="2" value="1" required></label>
+      <label>Timeout (ms)<input name="timeout_ms" type="number" min="10" max="120000" value="30000" required></label>
+    </div>
+    <p>Use synthetic data only. Tool actions are simulated.</p>
+    <button class="primary">Start evaluation →</button><div role="alert" id="error"></div>
+  </form>
+</dialog>
+</body></html>

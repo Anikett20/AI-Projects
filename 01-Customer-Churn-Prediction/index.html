@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Churn lab</title>
+<style>
+body{background:#f1f5f4;color:#132e39;font:16px/1.5 system-ui;max-width:980px;margin:auto;padding:4vw}
+header,section{border-radius:18px;padding:24px;margin-bottom:18px;background:white}
+header{background:#103446;color:white}small,a{color:#74e9cc}a{float:right}
+h1,h2,p{margin:.3em 0}h1{font-size:clamp(28px,5vw,52px);letter-spacing:-1px}
+table{width:100%;border-collapse:collapse;text-align:right}td,th{padding:9px;border-bottom:1px solid #dee7e5}
+td:first-child,th:first-child{text-align:left}tr:last-child{background:#def6ed}
+section{overflow:auto}#fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+input,button{padding:10px;font:inherit;border:1px solid #aec4c4;border-radius:8px;width:100%;box-sizing:border-box}
+button{background:#006953;color:white;cursor:pointer;margin:16px 0;width:auto;padding-inline:24px}
+output{font-weight:bold;margin-left:12px}progress{accent-color:#00846c;width:100%}
+</style>
+<header><a href="/docs">API docs</a><small>TELECOM / UCI IRANIAN CHURN</small>
+<h1>Customer churn lab</h1><p id="summary">Loading results...</p></header>
+<section><h2>Model comparison</h2><p>Validation results and one held-out test. AP summarizes the precision-recall curve.</p>
+<table><thead><tr><th>Model</th><th>Precision</th><th>Recall</th><th>F1</th><th>AP</th></tr></thead><tbody></tbody></table></section>
+<section><h2>Churn by complaint history</h2><p>Training customers only. Association does not establish cause.</p><div id="segments"></div></section>
+<section><h2>Score a customer</h2><p>Edit a training example from months 1–9. Complaints use 0 for no and 1 for yes. Tariff 1 is prepaid and 2 is contractual.</p>
+<form><div id="fields"></div><button>Estimate risk</button><output aria-live="polite"></output></form>
+Score threshold 0.50 · Uncalibrated estimate for month 12 · Educational use</section>
+<script>
+const q=s=>document.querySelector(s)
+const pct=x=>(100*x).toFixed(1)+'%'
+async function load(){
+ const r=await (await fetch('/report')).json()
+ const [[tn,fp],[fn,tp]]=r.test.matrix
+ q('#summary').textContent=r.winner+' / '+r.splits.test.size+' test customers · '+tp+' churners detected · '+fn+' missed · '+fp+' false alarms'
+ for(const [name,m] of Object.entries({...r.validation,[r.winner+' (test)']:r.test})){
+  const row=q('tbody').insertRow()
+  for(const v of [name,m.precision,m.recall,m.f1,m.ap])row.insertCell().textContent=typeof v==='number'?v.toFixed(3):v
+ }
+ for(const s of r.segments)q('#segments').innerHTML+=(s.complains?'Complaint':'No complaint')+' · '+s.lost+' / '+s.customers+' · '+pct(s.rate)+'<progress max="1" value="'+s.rate+'"></progress>'
+ const labels=['Failed calls','Complaint (0–1)','Months subscribed','Charge tier (0–9)','Call seconds','Calls','Text messages','Distinct numbers','Tariff (1–2)']
+ Object.entries(r.example).forEach(([k,v],i)=>{
+  q('#fields').innerHTML+='<label>'+labels[i]+'<input type="number" required min="'+(i===8?1:0)+'" max="'+({1:1,3:9,8:2}[i]??2147483647)+'" name="'+k+'" value="'+v+'"></label>'
+ })
+}
+q('form').onsubmit=async e=>{
+ e.preventDefault()
+ const body=Object.fromEntries([...new FormData(e.target)].map(([k,v])=>[k,Number(v)]))
+ try{
+  const res=await fetch('/predict',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+  if(!res.ok)throw Error()
+  const p=await res.json()
+  q('output').textContent=pct(p.score)+(p.flag?' · Flagged':' · Below threshold')
+ }catch{q('output').textContent='Check inputs and local server.'}
+}
+load().catch(()=>q('#summary').textContent='Unable to load report. Check the local server.')
+</script></html>

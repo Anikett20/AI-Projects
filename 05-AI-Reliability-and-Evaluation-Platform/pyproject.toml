@@ -1,0 +1,13 @@
+[project]
+name = "relay-evals"
+version = "1.0.0"
+description = "Local evaluation, telemetry and release gates for retrieval and tool decisions"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]

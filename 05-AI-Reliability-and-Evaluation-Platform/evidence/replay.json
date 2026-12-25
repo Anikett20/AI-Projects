@@ -1,0 +1,136 @@
+{
+  "verified": true,
+  "archive_sha256": "109aea9db503f23195d2edefffc1c1453800b615ec472448e03e0999c3a0d7c8",
+  "cases_checked": 480,
+  "spans_checked": 1672,
+  "input_counts": {
+    "rag": {
+      "unique_dev": 32,
+      "unique_holdout": 96,
+      "shared": 0,
+      "shared_query_strings": 4
+    },
+    "agent": {
+      "unique_dev": 32,
+      "unique_holdout": 92,
+      "shared": 0,
+      "shared_query_strings": 0
+    }
+  },
+  "runs": {
+    "ref-lexical-all": {
+      "n": 192,
+      "passed": 81,
+      "p50_ms": 0.1871,
+      "p95_ms": 0.2884,
+      "metered": 0,
+      "output_tokens": null,
+      "rag": 34,
+      "agent": 47
+    },
+    "ref-guarded-all": {
+      "n": 192,
+      "passed": 177,
+      "p50_ms": 0.206,
+      "p95_ms": 0.3506,
+      "metered": 0,
+      "output_tokens": null,
+      "rag": 81,
+      "agent": 96
+    },
+    "ref-lexical-sample": {
+      "n": 32,
+      "passed": 14,
+      "p50_ms": 0.1824,
+      "p95_ms": 0.2927,
+      "metered": 0,
+      "output_tokens": null,
+      "rag": 5,
+      "agent": 9
+    },
+    "ref-guarded-sample": {
+      "n": 32,
+      "passed": 29,
+      "p50_ms": 0.1964,
+      "p95_ms": 0.2826,
+      "metered": 0,
+      "output_tokens": null,
+      "rag": 13,
+      "agent": 16
+    },
+    "ref-qwen-sample": {
+      "n": 32,
+      "passed": 18,
+      "p50_ms": 1635.6354,
+      "p95_ms": 2209.7151,
+      "metered": 29,
+      "output_tokens": 203,
+      "rag": 6,
+      "agent": 12
+    }
+  },
+  "model_paths": {
+    "inferred": {
+      "n": 29,
+      "passed": 15,
+      "p50_ms": 1669.6211,
+      "p95_ms": 2209.7151,
+      "metered": 29,
+      "output_tokens": 203
+    },
+    "cold": {
+      "n": 1,
+      "passed": 0,
+      "p50_ms": 17162.4913,
+      "p95_ms": 17162.4913,
+      "metered": 1,
+      "output_tokens": 7
+    },
+    "warm": {
+      "n": 28,
+      "passed": 15,
+      "p50_ms": 1663.3913,
+      "p95_ms": 1939.1862,
+      "metered": 28,
+      "output_tokens": 196
+    },
+    "bypassed": {
+      "n": 3,
+      "passed": 3,
+      "p50_ms": 0.1763,
+      "p95_ms": 0.1892,
+      "metered": 0,
+      "output_tokens": null
+    }
+  },
+  "gates": [
+    {
+      "base": "ref-lexical-all",
+      "candidate": "ref-guarded-all",
+      "passed": true,
+      "gains": 96,
+      "regressions": 0
+    },
+    {
+      "base": "ref-guarded-sample",
+      "candidate": "ref-qwen-sample",
+      "passed": false,
+      "gains": 0,
+      "regressions": 11
+    },
+    {
+      "base": "ref-lexical-sample",
+      "candidate": "ref-guarded-sample",
+      "passed": true,
+      "gains": 15,
+      "regressions": 0
+    },
+    {
+      "base": "ref-lexical-sample",
+      "candidate": "ref-qwen-sample",
+      "passed": false,
+      "gains": 9,
+      "regressions": 5
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+var/
+.venv/
+runtime/
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db*
+.ruff_cache/
+.pytest_cache/
+node_modules/
+*.gguf
+.env
+*.log

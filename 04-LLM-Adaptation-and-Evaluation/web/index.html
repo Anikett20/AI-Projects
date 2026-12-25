@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relay · Ticket extraction lab</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="icon" href="/static/mark.svg" type="image/svg+xml">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#compare"><img src="/static/mark.svg" width="36" height="36" alt="">Relay</a>
+<nav aria-label="Lab views">
+<a href="#compare">Compare</a><a href="#results">Evaluation</a><a href="#training">Training</a>
+</nav>
+<div class="online"><i></i>Local CPU</div>
+</div></header>
+<main class="wrap">
+<noscript>Enable JavaScript to browse the experiment.</noscript>
+<div id="boot" role="status">Reading the benchmark…</div>
+<div id="app" hidden>
+<section id="compare" hidden>
+<div class="heading"><div><div class="kicker">Experiment 04 &nbsp; / &nbsp; SmolLM2 · 135M</div>
+<h1>Ticket extraction lab</h1>
+<p>Compare three ways to route a request, flag urgency and copy a reference.</p></div>
+<a class="outline" href="#results">View benchmark <span>↗</span></a></div>
+<div class="summary" id="summary"></div>
+<div class="ticket card">
+<div class="row"><label for="text">Support ticket</label><span class="small mono" id="source"></span></div>
+<textarea id="text" maxlength="360" rows="2" spellcheck="false" aria-describedby="privacy"></textarea>
+<div class="controls"><div class="samples"><button id="next">Next example <span>→</span></button><button id="miss">LoRA misses</button><button id="other">Out of domain</button></div>
+<button class="primary" id="run"><span>▶</span> Run all three</button></div>
+<div class="row note"><span class="small" id="privacy">Use fictional text only. New requests stay in memory on this PC.</span><span id="count" class="mono small"></span></div>
+<div id="status" role="status"></div>
+</div>
+<div id="gold"></div>
+<div id="outputs" class="grid"></div>
+<div class="sectionhead"><div><h2>Test tickets</h2><p>Choose a row to inspect the saved outputs above.</p></div><div class="controls">
+<select id="intent" aria-label="Filter intent"><option value="">All intents</option></select>
+<select id="filter" aria-label="Filter result"><option value="">All outcomes</option><option value="miss">LoRA misses</option><option value="gain">LoRA only correct</option><option value="fail">Any invalid JSON schema</option></select>
+</div></div>
+<div class="card"><div class="scroll" id="examples"></div><div class="pager row"><button id="prevPage">← Previous</button><span id="range" class="small"></span><button id="nextPage">Next →</button></div></div>
+</section>
+<section id="results" hidden>
+<div class="heading"><div><div class="kicker">Held-out evaluation &nbsp; / &nbsp; Free generation</div><h1>Benchmark results</h1>
+<p id="benchIntro"></p></div><a href="/api/results" download="relay-results.json" class="outline">Download JSON <span>↓</span></a></div>
+<div class="card scroll" id="metrics"></div>
+<div class="two" id="deltas"></div>
+<div class="sectionhead"><h2>Routing by class</h2><select id="arm" aria-label="Select model"></select></div>
+<div class="two"><div class="card pad"><h3>Precision and recall</h3><div id="classes" class="scroll"></div></div>
+<div class="card pad"><h3>Confusion matrix</h3><p class="small">Rows are expected intents. Columns are predictions.</p><div id="matrix" class="scroll"></div></div></div>
+<div class="card pad" id="abstain"></div>
+<h2>Scoring protocol</h2><div class="card pad prose" id="protocol"></div>
+</section>
+<section id="training" hidden>
+<div class="heading"><div><div class="kicker">Supervised fine-tuning &nbsp; / &nbsp; CPU · FP32</div>
+<h1>Inside the adapter</h1><p>Frozen SmolLM2 weights with low-rank updates in the upper decoder blocks.</p></div></div>
+<div class="summary" id="sizes"></div>
+<div class="card pad"><div class="row"><h2>Training loss</h2><div class="legend small"><span>Step</span><b>10-step mean</b></div></div>
+<div id="chart"></div><p class="small">Cross-entropy in nats per answer token. The x-axis counts optimizer steps.</p></div>
+<div class="two"><div class="card pad"><h3>Validation loss</h3><div id="epochs" class="scroll"></div><p class="small">Lowest validation loss determines which epoch is saved.</p></div>
+<div class="card pad"><h3>Configuration</h3><dl id="config"></dl></div></div>
+<h2>Dataset partitions</h2><div class="card pad"><div id="split" class="scroll"></div><p>Each original issue has four variants covering both urgency levels, with and without a reference. No family, normalized issue, normalized message or reference number crosses partitions.</p></div>
+<details class="card pad"><summary>Model and checkpoint fingerprints</summary><div id="hashes"></div></details>
+</section>
+<footer><span>Relay &nbsp; / &nbsp; Local adaptation lab</span><span>Synthetic data · No customer actions</span></footer>
+</div>
+</main>
+</body></html>

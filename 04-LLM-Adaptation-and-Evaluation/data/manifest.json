@@ -1,0 +1,17 @@
+{
+  "train": {
+    "tickets": 240,
+    "families": 60,
+    "sha256": "ed974a918edf306761e05af8426acdf000be086ecb0297ad67dc2361d9ce6e7b"
+  },
+  "validation": {
+    "tickets": 40,
+    "families": 10,
+    "sha256": "895b4106986ac2a583dda964eb26b5ffc62e7497a917eda7f020f13202002ee9"
+  },
+  "test": {
+    "tickets": 100,
+    "families": 25,
+    "sha256": "5b3e134c8ba0717acdc20e1d477db7ee962ff92bbb98a5ab05fd448df991a518"
+  }
+}

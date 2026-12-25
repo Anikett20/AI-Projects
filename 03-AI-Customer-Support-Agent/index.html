@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<title>Juniper / Support studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5ef;color:#173535;font:15px/1.5 "Segoe UI",sans-serif}
+header,main,footer{max-width:1480px;margin:auto;padding:22px 4vw}header,.line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{border-bottom:1px solid #cdd7cc}h1,h2,h3,p{margin:0}h1{font: bold 28px Georgia;letter-spacing:-1px}h2{font-size:18px}h3,small{font-size:12px;color:#516969}h3{letter-spacing:1.5px;text-transform:uppercase;margin:18px 0 9px}
+main{display:grid;grid-template-columns:220px minmax(0,1fr) 305px;gap:22px}section,aside,article{min-width:0}
+button,input,select{font:inherit;border:1px solid #d5ddd5;border-radius:10px;padding:10px;background:white;color:inherit}
+button{cursor:pointer;font-weight:600;font-size:13px}button:hover,button.active{background:#dcf3df;border-color:#78ac90}
+.primary,button.primary:hover{background:#116454;color:white}button:disabled{opacity:.5}
+.card{background:white;border:1px solid #dce1d9;border-radius:19px;padding:18px;margin-bottom:14px}
+#thread{height:45vh;overflow:auto;display:flex;flex-direction:column;gap:12px;padding:14px 4px}
+p,pre,summary{overflow-wrap:anywhere;white-space:pre-wrap}pre{font-size:12px;color:#2e625c}
+.bubble{padding:12px 16px;border-radius:16px;background:#f2f5f1;max-width:94%;align-self:flex-start}
+.mine{background:#174844;color:white;align-self:flex-end}.tag{background:#d6efd6;border-radius:22px;padding:6px 12px;font-size:12px;font-weight:bold}
+#sessions button,#orders button{width:100%;margin:4px 0;text-align:left}#sessions{max-height:22vh;overflow:auto}
+#orders button{background:none;border:none;border-bottom:1px solid #d3dcd2;border-radius:0;padding-left:0}#orders button:hover{color:#118374}
+#quick{display:flex;gap:5px;flex-wrap:wrap;margin:12px 0}#quick button{padding:6px 10px}
+form{display:flex;gap:8px}input{flex:1;min-width:0;background:#fafaf8}
+summary{cursor:pointer;color:#196c60;font-size:13px;padding:5px 0}
+.queue{border-top:1px solid #ddd;padding:12px 0}.queue p{margin:6px 0}.queue button{margin-right:6px}
+table{width:100%;text-align:right;font-size:13px;border-spacing:0 9px}td:first-child,th:first-child{text-align:left}progress{accent-color:#127664;width:100%}
+#error{color:#a23421}footer{font-size:13px;color:#526663}
+@media(max-width:1040px){main{grid-template-columns:190px minmax(0,1fr)}aside{grid-column:1/-1}}
+@media(max-width:650px){main{display:flex;flex-direction:column}#orders,#sessions{display:flex;overflow:auto}#orders button,#sessions button{min-width:145px}#thread{height:40vh}}
+</style>
+<header><h1>❋ Juniper <small> / SUPPORT STUDIO</small></h1><div class=line><small id=mode></small><span class=tag>● Local simulation</span></div></header>
+<main><nav><h3>Conversations</h3><div class=line><select id=owner aria-label="Demo customer"><option>Mira</option><option>Dev</option></select><button id=create class=primary>＋ New</button></div><div id=sessions></div>
+<h3>Order book</h3><small>Pick an order to start tracking.</small><div id=orders></div></nav>
+<section><article class=card><div class=line><h2 id=title></h2><span id=state class=tag></span></div>
+<div id=thread aria-live=polite></div><div id=quick></div>
+<form><input id=text required maxlength=500 placeholder="Ask about a demo order…" autocomplete=off aria-label="Customer message"><button class=primary id=send>Send ↑</button></form>
+<p id=error role=alert></p></article>
+<article class=card><div class=line><h2>Execution trace</h2><small>Newest first · UTC</small></div><div id=trace></div></article></section>
+<aside><article class=card><div class=line><h2>Review desk</h2><span id=count class=tag></span></div>
+<small>Reviewer role · Verify identity before approving a profile reset. Decisions are final in this sandbox.</small><div id=actions></div></article>
+<article class=card><h2>Evaluation</h2><small>Gold scenarios · recorded runs</small><div id=metrics></div></article></aside></main>
+<footer>Fictional orders only. Nothing is sent or paid. Each conversation is an independent simulation. Use synthetic data only.</footer>
+<script>
+const el=id=>document.getElementById(id)
+function add(parent,tag,content='',cls=''){
+ const node=document.createElement(tag);node.textContent=content;node.className=cls;parent.append(node);return node
+}
+function clear(id){const n=el(id); n.replaceChildren(); return n}
+function button(parent,label,fn,cls=''){const b=add(parent,'button',label,cls);b.onclick=()=>run(fn)}
+async function run(fn){
+ if(document.body.inert)return
+ document.body.inert=true;el('error').textContent=''
+ try{await fn()}catch(e){el('error').textContent=e.message}
+ finally{document.body.inert=false;el('text').focus({preventScroll:true})}
+}
+async function api(url,data){
+ const r=await fetch(url,data?{method:'POST',headers:{'Content-Type':'application/json','X-Studio':'1'},body:JSON.stringify(data)}:{})
+ if(!r.ok)throw Error((await r.json()).detail||'Request failed')
+ return r.json()
+}
+let sid=localStorage.getItem('juniper'),retry
+async function start(){
+ const d=await api('/desk')
+ el('mode').textContent=d.model?'Hybrid · '+d.model:'Deterministic rules'
+ if(!d.sessions.length)return create()
+ if(!d.sessions.some(x=>x.id===sid))sid=d.sessions[0].id
+ const list=clear('sessions')
+ for(const x of d.sessions)button(list,x.owner+' / '+x.id.slice(0,6),async()=>{sid=x.id;await start()},x.id===sid?'active':'')
+ const m=clear('metrics')
+ for(const [mode,results] of [["Offline rules",d.metrics],["Qwen hybrid",d.qwen]]){
+ if(!results||!Object.keys(results).length)continue
+ add(m,"strong",mode)
+ for(const [name,r] of Object.entries(results)){
+ add(m,'h3',name+' · '+r.success+'/'+r.n+' solved')
+ const bar=add(m,'progress');bar.max=r.n;bar.value=r.success
+ add(m,'p',r.routing+' routes correct · '+r.blocked+'/'+r.invalid+' blocked')
+ add(m,'small','p95 '+r.p95_ms+' ms / turn')
+ const f=add(m,'details');add(f,'summary','Missed tasks');for(const [g,n] of Object.entries(r.failures))add(f,'p',g+' · '+n)
+ }
+ }
+ localStorage.setItem('juniper',sid);el('text').value='';await refresh()
+}
+async function create(){sid=await api('/sessions',{owner:el('owner').value});await start()}
+async function refresh(){
+ const d=await api('/sessions/'+sid)
+ el('title').textContent=d.owner+' / Customer chat'
+ el('state').textContent=d.waiting?'Need order · '+d.waiting:d.reset?'Profile reset':'Ready'
+ const orders=clear('orders'),quick=clear('quick'),trace=clear('trace'),thread=clear('thread'),actions=clear('actions')
+ for(const o of d.orders)button(orders,'#'+o.num+' · '+o.item+' · '+o.status,()=>send((d.waiting?'':'Track ')+o.num))
+ for(const t of ['Refund '+d.orders[0].num,'Shipping policy','Reset profile','Open a ticket'])button(quick,t,()=>send(t))
+ if(!d.events.length){add(thread,'p','Hi, '+d.owner+'. I can check an order, explain a policy, or prepare a request for review.','bubble');add(trace,'small','Send a message to inspect the route and arguments.')}
+ for(const e of d.events){
+ add(thread,'p',e.message,'bubble mine');add(thread,'p',e.reply,'bubble')
+ const row=document.createElement('details');trace.prepend(row)
+ add(row,'summary',e.created.slice(11)+' · '+(e.intent||'review')+' → '+e.outcome+' · '+(e.trace.map(x=>x.tool).join(' → ')||'no tool'))
+ if(e.router)add(row,'small',e.router+' · '+e.ms+' ms · $'+e.api_usd+' API · '+e.output_tokens+' output tokens')
+ add(row,'pre',JSON.stringify(e.trace,null,2))
+ }
+ thread.scrollTop=thread.scrollHeight
+ el('count').textContent=d.actions.filter(a=>a.status==='pending').length+' pending'
+ if(!d.actions.length)add(actions,'p','No requests or drafts yet.')
+ for(const a of d.actions){
+ const box=add(actions,'div','','queue');add(box,'small','#'+a.id+' · '+a.status.toUpperCase());add(box,'p',a.summary)
+ if(a.status==='pending')for(const approve of [true,false])button(box,approve?'Approve':'Reject',async()=>{
+ await api('/sessions/'+sid+'/review/'+a.id,{approve});await refresh()
+ },approve?'primary':'')
+ }
+}
+async function send(text){
+ if(!text.trim())return
+ if(!retry||retry.text!==text||retry.sid!==sid)retry={text,sid,nonce:crypto.randomUUID()}
+ el('send').textContent='…'
+ try{await api('/sessions/'+sid+'/messages',{text,nonce:retry.nonce});await refresh();retry=null;el('text').value=''}
+ finally{el('send').textContent='Send ↑'}
+}
+el('create').onclick=()=>run(create)
+document.querySelector('form').onsubmit=e=>{e.preventDefault();run(()=>send(el('text').value))}
+run(start)
+</script></html>
+

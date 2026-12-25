@@ -1,0 +1,10 @@
+CREATE INDEX run_history ON runs(owner,created DESC);
+CREATE INDEX queue ON jobs(status,ready,run,ordinal);
+CREATE INDEX run_progress ON jobs(run,status);
+CREATE INDEX run_failures ON results(run,failure);
+CREATE INDEX audit_history ON audit(owner,seq DESC);
+CREATE INDEX suite_slices ON cases(suite,kind,cohort);
+CREATE UNIQUE INDEX active_attempt ON attempts(run,case_id) WHERE ended IS NULL;
+CREATE INDEX active_run ON runs(status,created);
+CREATE TRIGGER protect_cases BEFORE UPDATE ON cases BEGIN SELECT RAISE(ABORT,'Cases are immutable'); END;
+CREATE TRIGGER protect_suite BEFORE UPDATE ON suites BEGIN SELECT RAISE(ABORT,'Create a new revision'); END;

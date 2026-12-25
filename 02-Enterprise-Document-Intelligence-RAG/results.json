@@ -1,0 +1,53 @@
+{
+  "bm25": {
+    "recall3": 0.9,
+    "recall5": 0.9167,
+    "mrr5": 0.895,
+    "quote_support": 1,
+    "answered": 51,
+    "span_page_accuracy": 0.7,
+    "refusal": 0.775,
+    "by_group": {
+      "direct": 1,
+      "variant": 0.4,
+      "missing": 0.7,
+      "attack": 1
+    },
+    "median_ms": 0.318,
+    "p95_ms": 0.395
+  },
+  "dense": {
+    "recall3": 0.9833,
+    "recall5": 1,
+    "mrr5": 0.9875,
+    "quote_support": 1,
+    "answered": 51,
+    "span_page_accuracy": 0.7,
+    "refusal": 0.775,
+    "by_group": {
+      "direct": 1,
+      "variant": 0.4,
+      "missing": 0.7,
+      "attack": 1
+    },
+    "median_ms": 1.677,
+    "p95_ms": 2.4
+  },
+  "hybrid": {
+    "recall3": 0.9833,
+    "recall5": 1,
+    "mrr5": 0.9708,
+    "quote_support": 1,
+    "answered": 51,
+    "span_page_accuracy": 0.7,
+    "refusal": 0.775,
+    "by_group": {
+      "direct": 1,
+      "variant": 0.4,
+      "missing": 0.7,
+      "attack": 1
+    },
+    "median_ms": 1.669,
+    "p95_ms": 2.526
+  }
+}

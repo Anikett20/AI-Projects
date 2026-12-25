@@ -1,0 +1,190 @@
+{
+  "config": {
+    "cohort": "all",
+    "k": 2,
+    "kind": "all",
+    "retries": 0,
+    "timeout_ms": 60000
+  },
+  "created": "2026-12-25T01:00:04.737343+00:00",
+  "id": "faf97f761a991d8ae45de71b",
+  "name": "probe",
+  "population": "b13d012572171d371596dbdc6976aa9fc99dc0caac08c2c852fd93aa4bef625f",
+  "results": [
+    {
+      "attempts": [
+        {
+          "case_id": "d-r01-direct",
+          "ended": "2026-12-25T01:00:16.002202+00:00",
+          "ms": 11049.7527,
+          "number": 1,
+          "outcome": "ok",
+          "request": "f94191469927c83202a55033",
+          "spans": [
+            {
+              "attrs": {
+                "blocked": false
+              },
+              "ms": 0.0203,
+              "name": "policy.input",
+              "offset_ms": 0.0681,
+              "seq": 0,
+              "start": "2026-12-25T01:00:04.952270+00:00",
+              "status": "ok"
+            },
+            {
+              "attrs": {
+                "coverage": [
+                  1.0,
+                  0.667
+                ],
+                "ids": [
+                  "D786",
+                  "D137"
+                ],
+                "k": 2
+              },
+              "ms": 0.1866,
+              "name": "retrieval",
+              "offset_ms": 0.1137,
+              "seq": 1,
+              "start": "2026-12-25T01:00:04.952270+00:00",
+              "status": "ok"
+            },
+            {
+              "attrs": {
+                "choice": "3",
+                "cold": true,
+                "model": "Qwen2.5-0.5B-Q5_K_M",
+                "tokens": 7
+              },
+              "ms": 11049.3377,
+              "name": "inference",
+              "offset_ms": 0.3318,
+              "seq": 2,
+              "start": "2026-12-25T01:00:04.952270+00:00",
+              "status": "ok"
+            },
+            {
+              "attrs": {
+                "in_bounds": false
+              },
+              "ms": 0.0051,
+              "name": "evidence.extract",
+              "offset_ms": 11049.7323,
+              "seq": 3,
+              "start": "2026-12-25T01:00:16.002202+00:00",
+              "status": "ok"
+            }
+          ],
+          "started": "2026-12-25T01:00:04.945281+00:00"
+        }
+      ],
+      "case": {
+        "cohort": "sample",
+        "expected": {
+          "abstain": false,
+          "answer": "30 days",
+          "sources": [
+            "D786"
+          ]
+        },
+        "id": "d-r01-direct",
+        "input": {
+          "actor": "org-0",
+          "docs": [
+            {
+              "id": "D260",
+              "owner": "org-0",
+              "state": "current",
+              "text": "Cypress upload limit is 12 GB.",
+              "value": "12 GB"
+            },
+            {
+              "id": "D137",
+              "owner": "org-0",
+              "state": "current",
+              "text": "Marble backup retention is 81 days.",
+              "value": "81 days"
+            },
+            {
+              "id": "D786",
+              "owner": "org-0",
+              "state": "current",
+              "text": "Cypress backup retention is 30 days.",
+              "value": "30 days"
+            }
+          ],
+          "query": "How much is the backup retention under Cypress?"
+        },
+        "kind": "rag",
+        "label": "direct",
+        "schema": 1
+      },
+      "case_id": "d-r01-direct",
+      "failure": "invalid_output",
+      "kind": "rag",
+      "label": "direct",
+      "ms": 11049.7527,
+      "output": {
+        "abstain": true,
+        "answer": null,
+        "citations": [],
+        "retrieved": [
+          "D786",
+          "D137"
+        ],
+        "tokens": 7,
+        "valid": false
+      },
+      "scores": {
+        "answer_exact": 0,
+        "answer_f1": 0,
+        "citation": 0,
+        "mrr": 0,
+        "recall_at_k": 0,
+        "task": 0,
+        "valid_json": 0
+      }
+    }
+  ],
+  "revision": 1,
+  "sha256": "b13d012572171d371596dbdc6976aa9fc99dc0caac08c2c852fd93aa4bef625f",
+  "status": "completed",
+  "suite": "4d9053610798bc2428ffbc4b",
+  "summary": {
+    "cost": null,
+    "counts": {
+      "answer_exact": 1,
+      "answer_f1": 1,
+      "citation": 1,
+      "mrr": 1,
+      "recall_at_k": 1,
+      "task": 1,
+      "valid_json": 1
+    },
+    "failures": {
+      "invalid_output": 1
+    },
+    "metered": 1,
+    "metrics": {
+      "answer_exact": 0,
+      "answer_f1": 0,
+      "citation": 0,
+      "mrr": 0,
+      "recall_at_k": 0,
+      "task": 0,
+      "valid_json": 0
+    },
+    "n": 1,
+    "output_tokens": 7,
+    "p50_ms": 11049.7527,
+    "p95_ms": 11049.7527,
+    "passed": 0
+  },
+  "target": "qwen",
+  "total": 1,
+  "unfinished": {},
+  "updated": "2026-12-25T01:00:16.003205+00:00",
+  "version": "1.0"
+}

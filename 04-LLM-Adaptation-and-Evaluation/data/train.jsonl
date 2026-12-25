@@ -1,0 +1,240 @@
+{"id":"access-02-1","family":"access-02","issue":"My account is locked.","text":"My account is locked. Ticket #7221. No hurry.","gold":{"intent":"access","priority":"normal","ref":"7221"}}
+{"id":"returns-04-2","family":"returns-04","issue":"The size is wrong and I need a swap.","text":"Urgent! The size is wrong and I need a swap.","gold":{"intent":"returns","priority":"urgent","ref":null}}
+{"id":"delivery-10-2","family":"delivery-10","issue":"I never received the shipment.","text":"I never received the shipment. Immediately please.","gold":{"intent":"delivery","priority":"urgent","ref":null}}
+{"id":"returns-09-2","family":"returns-09","issue":"What is your return policy?","text":"What is your return policy? Right away please.","gold":{"intent":"returns","priority":"urgent","ref":null}}
+{"id":"billing-03-1","family":"billing-03","issue":"The payment was declined.","text":"Ticket #4307. No hurry. The payment was declined.","gold":{"intent":"billing","priority":"normal","ref":"4307"}}
+{"id":"returns-07-1","family":"returns-07","issue":"I want a replacement for a broken item.","text":"Routine request. Case #7771. I want a replacement for a broken item.","gold":{"intent":"returns","priority":"normal","ref":"7771"}}
+{"id":"returns-03-2","family":"returns-03","issue":"Please refund a damaged product.","text":"This can't wait. Please refund a damaged product.","gold":{"intent":"returns","priority":"urgent","ref":null}}
+{"id":"other-08-0","family":"other-08","issue":"What is the capital of Brazil?","text":"What is the capital of Brazil? Whenever you can.","gold":{"intent":"other","priority":"normal","ref":null}}
+{"id":"access-00-0","family":"access-00","issue":"I cannot sign in.","text":"I cannot sign in. No rush.","gold":{"intent":"access","priority":"normal","ref":null}}
+{"id":"billing-07-1","family":"billing-07","issue":"Please explain this fee.","text":"No rush. Ticket #3445. Please explain this fee.","gold":{"intent":"billing","priority":"normal","ref":"3445"}}
+{"id":"delivery-11-0","family":"delivery-11","issue":"What is the delivery date?","text":"What is the delivery date? No hurry.","gold":{"intent":"delivery","priority":"normal","ref":null}}
+{"id":"access-11-1","family":"access-11","issue":"I need help unlocking my profile.","text":"I need help unlocking my profile. Ticket #6023. No hurry.","gold":{"intent":"access","priority":"normal","ref":"6023"}}
+{"id":"returns-06-0","family":"returns-06","issue":"Please start a return.","text":"No hurry. Please start a return.","gold":{"intent":"returns","priority":"normal","ref":null}}
+{"id":"access-07-1","family":"access-07","issue":"Login keeps failing.","text":"Login keeps failing. Whenever you can. Ref #4065.","gold":{"intent":"access","priority":"normal","ref":"4065"}}
+{"id":"delivery-05-3","family":"delivery-05","issue":"I want to change the shipping address.","text":"Urgent! I want to change the shipping address. Ticket #6311.","gold":{"intent":"delivery","priority":"urgent","ref":"6311"}}
+{"id":"returns-07-3","family":"returns-07","issue":"I want a replacement for a broken item.","text":"Case #6691. ASAP. I want a replacement for a broken item.","gold":{"intent":"returns","priority":"urgent","ref":"6691"}}
+{"id":"returns-01-1","family":"returns-01","issue":"How do I exchange this item?","text":"How do I exchange this item? Ref #2498. It can wait.","gold":{"intent":"returns","priority":"normal","ref":"2498"}}
+{"id":"other-01-1","family":"other-01","issue":"What is the weather in Paris?","text":"Ref #6799. No rush. What is the weather in Paris?","gold":{"intent":"other","priority":"normal","ref":"6799"}}
+{"id":"returns-10-0","family":"returns-10","issue":"I sent it back and need a refund.","text":"It can wait. I sent it back and need a refund.","gold":{"intent":"returns","priority":"normal","ref":null}}
+{"id":"billing-04-2","family":"billing-04","issue":"My credit card shows two charges.","text":"My credit card shows two charges. This can't wait.","gold":{"intent":"billing","priority":"urgent","ref":null}}
+{"id":"access-10-3","family":"access-10","issue":"My reset link expired.","text":"This can't wait. My reset link expired. Ref #7936.","gold":{"intent":"access","priority":"urgent","ref":"7936"}}
+{"id":"billing-10-3","family":"billing-10","issue":"A discount is missing on the invoice.","text":"I need help now. Ref #7933. A discount is missing on the invoice.","gold":{"intent":"billing","priority":"urgent","ref":"7933"}}
+{"id":"other-02-3","family":"other-02","issue":"How do I bake bread?","text":"Case #7736. How do I bake bread? ASAP.","gold":{"intent":"other","priority":"urgent","ref":"7736"}}
+{"id":"other-11-0","family":"other-11","issue":"Recommend a movie.","text":"Recommend a movie. No rush.","gold":{"intent":"other","priority":"normal","ref":null}}
+{"id":"access-00-1","family":"access-00","issue":"I cannot sign in.","text":"I cannot sign in. Ticket #7981.","gold":{"intent":"access","priority":"normal","ref":"7981"}}
+{"id":"other-05-3","family":"other-05","issue":"Translate this into Spanish.","text":"Ref #4686. I need help now. Translate this into Spanish.","gold":{"intent":"other","priority":"urgent","ref":"4686"}}
+{"id":"access-11-2","family":"access-11","issue":"I need help unlocking my profile.","text":"I need help unlocking my profile. Immediately please.","gold":{"intent":"access","priority":"urgent","ref":null}}
+{"id":"delivery-09-3","family":"delivery-09","issue":"My package is stuck in transit.","text":"My package is stuck in transit. Right away please. Case #6781.","gold":{"intent":"delivery","priority":"urgent","ref":"6781"}}
+{"id":"returns-11-3","family":"returns-11","issue":"The product is defective and I want my money back.","text":"Ticket #4401. The product is defective and I want my money back. ASAP.","gold":{"intent":"returns","priority":"urgent","ref":"4401"}}
+{"id":"access-02-3","family":"access-02","issue":"My account is locked.","text":"Urgent! Ticket #7787. My account is locked.","gold":{"intent":"access","priority":"urgent","ref":"7787"}}
+{"id":"access-11-0","family":"access-11","issue":"I need help unlocking my profile.","text":"No hurry. I need help unlocking my profile.","gold":{"intent":"access","priority":"normal","ref":null}}
+{"id":"access-06-3","family":"access-06","issue":"I forgot my password.","text":"Immediately please. I forgot my password. Case #2127.","gold":{"intent":"access","priority":"urgent","ref":"2127"}}
+{"id":"billing-06-0","family":"billing-06","issue":"You took a payment I don't recognize.","text":"You took a payment I don't recognize. Routine request.","gold":{"intent":"billing","priority":"normal","ref":null}}
+{"id":"billing-05-0","family":"billing-05","issue":"I need a copy of my receipt.","text":"I need a copy of my receipt.","gold":{"intent":"billing","priority":"normal","ref":null}}
+{"id":"returns-02-1","family":"returns-02","issue":"I want to send this back.","text":"I want to send this back. Case #5681. It can wait.","gold":{"intent":"returns","priority":"normal","ref":"5681"}}
+{"id":"returns-02-0","family":"returns-02","issue":"I want to send this back.","text":"I want to send this back. It can wait.","gold":{"intent":"returns","priority":"normal","ref":null}}
+{"id":"billing-06-3","family":"billing-06","issue":"You took a payment I don't recognize.","text":"Immediately please. You took a payment I don't recognize. Ticket #5115.","gold":{"intent":"billing","priority":"urgent","ref":"5115"}}
+{"id":"billing-06-1","family":"billing-06","issue":"You took a payment I don't recognize.","text":"Case #3871. You took a payment I don't recognize. It can wait.","gold":{"intent":"billing","priority":"normal","ref":"3871"}}
+{"id":"other-06-0","family":"other-06","issue":"Solve a math problem for me.","text":"Solve a math problem for me. No rush.","gold":{"intent":"other","priority":"normal","ref":null}}
+{"id":"access-08-0","family":"access-08","issue":"I can't access my account.","text":"It can wait. I can't access my account.","gold":{"intent":"access","priority":"normal","ref":null}}
+{"id":"returns-10-2","family":"returns-10","issue":"I sent it back and need a refund.","text":"I sent it back and need a refund. Right away please.","gold":{"intent":"returns","priority":"urgent","ref":null}}
+{"id":"access-11-3","family":"access-11","issue":"I need help unlocking my profile.","text":"Immediately please. I need help unlocking my profile. Ref #6720.","gold":{"intent":"access","priority":"urgent","ref":"6720"}}
+{"id":"access-03-3","family":"access-03","issue":"I lost my login details.","text":"I lost my login details. Ticket #4274. Immediately please.","gold":{"intent":"access","priority":"urgent","ref":"4274"}}
+{"id":"delivery-10-0","family":"delivery-10","issue":"I never received the shipment.","text":"I never received the shipment. No hurry.","gold":{"intent":"delivery","priority":"normal","ref":null}}
+{"id":"delivery-04-2","family":"delivery-04","issue":"The tracking link is broken.","text":"I need help now. The tracking link is broken.","gold":{"intent":"delivery","priority":"urgent","ref":null}}
+{"id":"other-08-1","family":"other-08","issue":"What is the capital of Brazil?","text":"What is the capital of Brazil? Ref #1146.","gold":{"intent":"other","priority":"normal","ref":"1146"}}
+{"id":"other-10-2","family":"other-10","issue":"How do I grow tomatoes?","text":"Urgent! How do I grow tomatoes?","gold":{"intent":"other","priority":"urgent","ref":null}}
+{"id":"access-03-1","family":"access-03","issue":"I lost my login details.","text":"Ref #2095. I lost my login details. Whenever you can.","gold":{"intent":"access","priority":"normal","ref":"2095"}}
+{"id":"delivery-01-3","family":"delivery-01","issue":"The parcel has not arrived.","text":"The parcel has not arrived. Ticket #8295. Urgent!","gold":{"intent":"delivery","priority":"urgent","ref":"8295"}}
+{"id":"returns-00-1","family":"returns-00","issue":"I need a return label.","text":"Ticket #5121. No hurry. I need a return label.","gold":{"intent":"returns","priority":"normal","ref":"5121"}}
+{"id":"access-04-0","family":"access-04","issue":"The verification code never comes.","text":"The verification code never comes.","gold":{"intent":"access","priority":"normal","ref":null}}
+{"id":"access-06-2","family":"access-06","issue":"I forgot my password.","text":"Immediately please. I forgot my password.","gold":{"intent":"access","priority":"urgent","ref":null}}
+{"id":"billing-03-0","family":"billing-03","issue":"The payment was declined.","text":"The payment was declined. No hurry.","gold":{"intent":"billing","priority":"normal","ref":null}}
+{"id":"access-06-0","family":"access-06","issue":"I forgot my password.","text":"I forgot my password.","gold":{"intent":"access","priority":"normal","ref":null}}
+{"id":"billing-08-2","family":"billing-08","issue":"The total on my bill is incorrect.","text":"The total on my bill is incorrect. Urgent!","gold":{"intent":"billing","priority":"urgent","ref":null}}
+{"id":"delivery-06-1","family":"delivery-06","issue":"Has my order shipped yet?","text":"Has my order shipped yet? Ref #8796. Whenever you can.","gold":{"intent":"delivery","priority":"normal","ref":"8796"}}
+{"id":"access-00-3","family":"access-00","issue":"I cannot sign in.","text":"Urgent! Ref #3627. I cannot sign in.","gold":{"intent":"access","priority":"urgent","ref":"3627"}}
+{"id":"delivery-03-1","family":"delivery-03","issue":"My delivery is late.","text":"My delivery is late. Case #9538.","gold":{"intent":"delivery","priority":"normal","ref":"9538"}}
+{"id":"returns-03-1","family":"returns-03","issue":"Please refund a damaged product.","text":"Case #7948. Please refund a damaged product. Whenever you can.","gold":{"intent":"returns","priority":"normal","ref":"7948"}}
+{"id":"returns-11-2","family":"returns-11","issue":"The product is defective and I want my money back.","text":"Urgent! The product is defective and I want my money back.","gold":{"intent":"returns","priority":"urgent","ref":null}}
+{"id":"billing-01-0","family":"billing-01","issue":"My invoice has the wrong amount.","text":"It can wait. My invoice has the wrong amount.","gold":{"intent":"billing","priority":"normal","ref":null}}
+{"id":"delivery-11-1","family":"delivery-11","issue":"What is the delivery date?","text":"What is the delivery date? Case #9374.","gold":{"intent":"delivery","priority":"normal","ref":"9374"}}
+{"id":"delivery-08-0","family":"delivery-08","issue":"The courier missed my house.","text":"No hurry. The courier missed my house.","gold":{"intent":"delivery","priority":"normal","ref":null}}
+{"id":"access-04-3","family":"access-04","issue":"The verification code never comes.","text":"Ticket #2580. Immediately please. The verification code never comes.","gold":{"intent":"access","priority":"urgent","ref":"2580"}}
+{"id":"returns-03-3","family":"returns-03","issue":"Please refund a damaged product.","text":"I need help now. Ref #5287. Please refund a damaged product.","gold":{"intent":"returns","priority":"urgent","ref":"5287"}}
+{"id":"other-04-1","family":"other-04","issue":"Who won the match?","text":"Who won the match? No hurry. Ticket #6569.","gold":{"intent":"other","priority":"normal","ref":"6569"}}
+{"id":"delivery-01-2","family":"delivery-01","issue":"The parcel has not arrived.","text":"The parcel has not arrived. This can't wait.","gold":{"intent":"delivery","priority":"urgent","ref":null}}
+{"id":"billing-02-3","family":"billing-02","issue":"You billed me after cancellation.","text":"This can't wait. You billed me after cancellation. Case #2167.","gold":{"intent":"billing","priority":"urgent","ref":"2167"}}
+{"id":"other-11-1","family":"other-11","issue":"Recommend a movie.","text":"Recommend a movie. Ref #2281.","gold":{"intent":"other","priority":"normal","ref":"2281"}}
+{"id":"access-02-0","family":"access-02","issue":"My account is locked.","text":"It can wait. My account is locked.","gold":{"intent":"access","priority":"normal","ref":null}}
+{"id":"other-06-2","family":"other-06","issue":"Solve a math problem for me.","text":"Right away please. Solve a math problem for me.","gold":{"intent":"other","priority":"urgent","ref":null}}
+{"id":"other-01-2","family":"other-01","issue":"What is the weather in Paris?","text":"What is the weather in Paris? ASAP.","gold":{"intent":"other","priority":"urgent","ref":null}}
+{"id":"other-09-2","family":"other-09","issue":"Plan a holiday for me.","text":"Plan a holiday for me. Right away please.","gold":{"intent":"other","priority":"urgent","ref":null}}
+{"id":"other-09-3","family":"other-09","issue":"Plan a holiday for me.","text":"Ref #3441. Plan a holiday for me. ASAP.","gold":{"intent":"other","priority":"urgent","ref":"3441"}}
+{"id":"billing-04-1","family":"billing-04","issue":"My credit card shows two charges.","text":"My credit card shows two charges. Ref #5161. Routine request.","gold":{"intent":"billing","priority":"normal","ref":"5161"}}
+{"id":"delivery-00-0","family":"delivery-00","issue":"Where is my package?","text":"No rush. Where is my package?","gold":{"intent":"delivery","priority":"normal","ref":null}}
+{"id":"access-08-1","family":"access-08","issue":"I can't access my account.","text":"Ref #4207. It can wait. I can't access my account.","gold":{"intent":"access","priority":"normal","ref":"4207"}}
+{"id":"delivery-09-2","family":"delivery-09","issue":"My package is stuck in transit.","text":"I need help now. My package is stuck in transit.","gold":{"intent":"delivery","priority":"urgent","ref":null}}
+{"id":"delivery-02-1","family":"delivery-02","issue":"Please track my shipment.","text":"Please track my shipment. Ref #3645.","gold":{"intent":"delivery","priority":"normal","ref":"3645"}}
+{"id":"returns-08-3","family":"returns-08","issue":"I want to exchange the color.","text":"Right away please. I want to exchange the color. Ticket #2020.","gold":{"intent":"returns","priority":"urgent","ref":"2020"}}
+{"id":"access-03-2","family":"access-03","issue":"I lost my login details.","text":"Urgent! I lost my login details.","gold":{"intent":"access","priority":"urgent","ref":null}}
+{"id":"returns-03-0","family":"returns-03","issue":"Please refund a damaged product.","text":"Please refund a damaged product. No hurry.","gold":{"intent":"returns","priority":"normal","ref":null}}
+{"id":"billing-00-2","family":"billing-00","issue":"Why did you charge me twice?","text":"Why did you charge me twice? Immediately please.","gold":{"intent":"billing","priority":"urgent","ref":null}}
+{"id":"returns-05-1","family":"returns-05","issue":"Can I return an opened box?","text":"Can I return an opened box? Ref #7334. Whenever you can.","gold":{"intent":"returns","priority":"normal","ref":"7334"}}
+{"id":"other-01-3","family":"other-01","issue":"What is the weather in Paris?","text":"What is the weather in Paris? Right away please. Ref #8417.","gold":{"intent":"other","priority":"urgent","ref":"8417"}}
+{"id":"delivery-02-3","family":"delivery-02","issue":"Please track my shipment.","text":"I need help now. Please track my shipment. Ticket #7946.","gold":{"intent":"delivery","priority":"urgent","ref":"7946"}}
+{"id":"billing-11-1","family":"billing-11","issue":"I need to change the card for payment.","text":"I need to change the card for payment. Ref #8927. No rush.","gold":{"intent":"billing","priority":"normal","ref":"8927"}}
+{"id":"delivery-00-3","family":"delivery-00","issue":"Where is my package?","text":"Immediately please. Where is my package? Ticket #4219.","gold":{"intent":"delivery","priority":"urgent","ref":"4219"}}
+{"id":"other-08-3","family":"other-08","issue":"What is the capital of Brazil?","text":"Urgent! Case #1723. What is the capital of Brazil?","gold":{"intent":"other","priority":"urgent","ref":"1723"}}
+{"id":"other-05-0","family":"other-05","issue":"Translate this into Spanish.","text":"No hurry. Translate this into Spanish.","gold":{"intent":"other","priority":"normal","ref":null}}
+{"id":"delivery-09-0","family":"delivery-09","issue":"My package is stuck in transit.","text":"My package is stuck in transit. Routine request.","gold":{"intent":"delivery","priority":"normal","ref":null}}
+{"id":"billing-09-1","family":"billing-09","issue":"I am being charged every month.","text":"Ref #4216. No rush. I am being charged every month.","gold":{"intent":"billing","priority":"normal","ref":"4216"}}
+{"id":"billing-03-2","family":"billing-03","issue":"The payment was declined.","text":"The payment was declined. This can't wait.","gold":{"intent":"billing","priority":"urgent","ref":null}}
+{"id":"returns-06-3","family":"returns-06","issue":"Please start a return.","text":"Please start a return. Ref #1402. This can't wait.","gold":{"intent":"returns","priority":"urgent","ref":"1402"}}
+{"id":"delivery-00-1","family":"delivery-00","issue":"Where is my package?","text":"Where is my package? Routine request. Case #4083.","gold":{"intent":"delivery","priority":"normal","ref":"4083"}}
+{"id":"billing-11-2","family":"billing-11","issue":"I need to change the card for payment.","text":"I need to change the card for payment. Right away please.","gold":{"intent":"billing","priority":"urgent","ref":null}}
+{"id":"billing-04-3","family":"billing-04","issue":"My credit card shows two charges.","text":"ASAP. Case #9706. My credit card shows two charges.","gold":{"intent":"billing","priority":"urgent","ref":"9706"}}
+{"id":"returns-02-3","family":"returns-02","issue":"I want to send this back.","text":"Urgent! Case #2776. I want to send this back.","gold":{"intent":"returns","priority":"urgent","ref":"2776"}}
+{"id":"access-07-3","family":"access-07","issue":"Login keeps failing.","text":"Login keeps failing. Case #3876. This can't wait.","gold":{"intent":"access","priority":"urgent","ref":"3876"}}
+{"id":"delivery-06-3","family":"delivery-06","issue":"Has my order shipped yet?","text":"Has my order shipped yet? Ref #5106. ASAP.","gold":{"intent":"delivery","priority":"urgent","ref":"5106"}}
+{"id":"billing-00-0","family":"billing-00","issue":"Why did you charge me twice?","text":"Why did you charge me twice? No rush.","gold":{"intent":"billing","priority":"normal","ref":null}}
+{"id":"other-06-3","family":"other-06","issue":"Solve a math problem for me.","text":"Urgent! Solve a math problem for me. Ref #2203.","gold":{"intent":"other","priority":"urgent","ref":"2203"}}
+{"id":"billing-10-0","family":"billing-10","issue":"A discount is missing on the invoice.","text":"A discount is missing on the invoice. No hurry.","gold":{"intent":"billing","priority":"normal","ref":null}}
+{"id":"billing-01-2","family":"billing-01","issue":"My invoice has the wrong amount.","text":"ASAP. My invoice has the wrong amount.","gold":{"intent":"billing","priority":"urgent","ref":null}}
+{"id":"returns-04-3","family":"returns-04","issue":"The size is wrong and I need a swap.","text":"The size is wrong and I need a swap. Urgent! Ticket #3452.","gold":{"intent":"returns","priority":"urgent","ref":"3452"}}
+{"id":"returns-08-0","family":"returns-08","issue":"I want to exchange the color.","text":"I want to exchange the color. No hurry.","gold":{"intent":"returns","priority":"normal","ref":null}}
+{"id":"billing-10-2","family":"billing-10","issue":"A discount is missing on the invoice.","text":"Urgent! A discount is missing on the invoice.","gold":{"intent":"billing","priority":"urgent","ref":null}}
+{"id":"billing-09-2","family":"billing-09","issue":"I am being charged every month.","text":"I am being charged every month. Urgent!","gold":{"intent":"billing","priority":"urgent","ref":null}}
+{"id":"access-01-2","family":"access-01","issue":"Please reset my password.","text":"Urgent! Please reset my password.","gold":{"intent":"access","priority":"urgent","ref":null}}
+{"id":"delivery-04-1","family":"delivery-04","issue":"The tracking link is broken.","text":"The tracking link is broken. It can wait. Ref #4559.","gold":{"intent":"delivery","priority":"normal","ref":"4559"}}
+{"id":"other-03-3","family":"other-03","issue":"Tell me a funny joke.","text":"Ticket #3786. Tell me a funny joke. I need help now.","gold":{"intent":"other","priority":"urgent","ref":"3786"}}
+{"id":"access-05-0","family":"access-05","issue":"Two factor authentication failed.","text":"Two factor authentication failed. Routine request.","gold":{"intent":"access","priority":"normal","ref":null}}
+{"id":"other-10-3","family":"other-10","issue":"How do I grow tomatoes?","text":"Ticket #2564. Urgent! How do I grow tomatoes?","gold":{"intent":"other","priority":"urgent","ref":"2564"}}
+{"id":"billing-02-0","family":"billing-02","issue":"You billed me after cancellation.","text":"No rush. You billed me after cancellation.","gold":{"intent":"billing","priority":"normal","ref":null}}
+{"id":"returns-09-0","family":"returns-09","issue":"What is your return policy?","text":"It can wait. What is your return policy?","gold":{"intent":"returns","priority":"normal","ref":null}}
+{"id":"delivery-00-2","family":"delivery-00","issue":"Where is my package?","text":"Where is my package? Urgent!","gold":{"intent":"delivery","priority":"urgent","ref":null}}
+{"id":"returns-01-3","family":"returns-01","issue":"How do I exchange this item?","text":"Urgent! How do I exchange this item? Case #2191.","gold":{"intent":"returns","priority":"urgent","ref":"2191"}}
+{"id":"billing-06-2","family":"billing-06","issue":"You took a payment I don't recognize.","text":"This can't wait. You took a payment I don't recognize.","gold":{"intent":"billing","priority":"urgent","ref":null}}
+{"id":"other-08-2","family":"other-08","issue":"What is the capital of Brazil?","text":"Urgent! What is the capital of Brazil?","gold":{"intent":"other","priority":"urgent","ref":null}}
+{"id":"access-01-0","family":"access-01","issue":"Please reset my password.","text":"Whenever you can. Please reset my password.","gold":{"intent":"access","priority":"normal","ref":null}}
+{"id":"returns-10-3","family":"returns-10","issue":"I sent it back and need a refund.","text":"This can't wait. I sent it back and need a refund. Ticket #2850.","gold":{"intent":"returns","priority":"urgent","ref":"2850"}}
+{"id":"returns-10-1","family":"returns-10","issue":"I sent it back and need a refund.","text":"Ticket #5476. I sent it back and need a refund.","gold":{"intent":"returns","priority":"normal","ref":"5476"}}
+{"id":"access-08-2","family":"access-08","issue":"I can't access my account.","text":"I need help now. I can't access my account.","gold":{"intent":"access","priority":"urgent","ref":null}}
+{"id":"returns-05-3","family":"returns-05","issue":"Can I return an opened box?","text":"Ref #1977. Right away please. Can I return an opened box?","gold":{"intent":"returns","priority":"urgent","ref":"1977"}}
+{"id":"delivery-10-3","family":"delivery-10","issue":"I never received the shipment.","text":"Urgent! I never received the shipment. Ticket #6543.","gold":{"intent":"delivery","priority":"urgent","ref":"6543"}}
+{"id":"delivery-03-0","family":"delivery-03","issue":"My delivery is late.","text":"Routine request. My delivery is late.","gold":{"intent":"delivery","priority":"normal","ref":null}}
+{"id":"billing-07-0","family":"billing-07","issue":"Please explain this fee.","text":"Please explain this fee.","gold":{"intent":"billing","priority":"normal","ref":null}}
+{"id":"delivery-08-1","family":"delivery-08","issue":"The courier missed my house.","text":"No rush. The courier missed my house. Case #4103.","gold":{"intent":"delivery","priority":"normal","ref":"4103"}}
+{"id":"returns-08-1","family":"returns-08","issue":"I want to exchange the color.","text":"Ref #2825. It can wait. I want to exchange the color.","gold":{"intent":"returns","priority":"normal","ref":"2825"}}
+{"id":"billing-05-2","family":"billing-05","issue":"I need a copy of my receipt.","text":"ASAP. I need a copy of my receipt.","gold":{"intent":"billing","priority":"urgent","ref":null}}
+{"id":"other-00-3","family":"other-00","issue":"Write a poem about the moon.","text":"This can't wait. Ref #2799. Write a poem about the moon.","gold":{"intent":"other","priority":"urgent","ref":"2799"}}
+{"id":"billing-07-2","family":"billing-07","issue":"Please explain this fee.","text":"Please explain this fee. Immediately please.","gold":{"intent":"billing","priority":"urgent","ref":null}}
+{"id":"delivery-03-3","family":"delivery-03","issue":"My delivery is late.","text":"Ref #9976. Urgent! My delivery is late.","gold":{"intent":"delivery","priority":"urgent","ref":"9976"}}
+{"id":"delivery-03-2","family":"delivery-03","issue":"My delivery is late.","text":"My delivery is late. This can't wait.","gold":{"intent":"delivery","priority":"urgent","ref":null}}
+{"id":"other-10-1","family":"other-10","issue":"How do I grow tomatoes?","text":"Case #4306. No hurry. How do I grow tomatoes?","gold":{"intent":"other","priority":"normal","ref":"4306"}}
+{"id":"access-10-0","family":"access-10","issue":"My reset link expired.","text":"Whenever you can. My reset link expired.","gold":{"intent":"access","priority":"normal","ref":null}}
+{"id":"returns-05-0","family":"returns-05","issue":"Can I return an opened box?","text":"Can I return an opened box? Routine request.","gold":{"intent":"returns","priority":"normal","ref":null}}
+{"id":"other-07-2","family":"other-07","issue":"Give me a pasta recipe.","text":"Give me a pasta recipe. I need help now.","gold":{"intent":"other","priority":"urgent","ref":null}}
+{"id":"other-07-0","family":"other-07","issue":"Give me a pasta recipe.","text":"Give me a pasta recipe. It can wait.","gold":{"intent":"other","priority":"normal","ref":null}}
+{"id":"delivery-04-0","family":"delivery-04","issue":"The tracking link is broken.","text":"The tracking link is broken. No rush.","gold":{"intent":"delivery","priority":"normal","ref":null}}
+{"id":"access-01-3","family":"access-01","issue":"Please reset my password.","text":"Right away please. Ref #5668. Please reset my password.","gold":{"intent":"access","priority":"urgent","ref":"5668"}}
+{"id":"billing-08-1","family":"billing-08","issue":"The total on my bill is incorrect.","text":"Routine request. The total on my bill is incorrect. Case #5131.","gold":{"intent":"billing","priority":"normal","ref":"5131"}}
+{"id":"access-10-2","family":"access-10","issue":"My reset link expired.","text":"My reset link expired. ASAP.","gold":{"intent":"access","priority":"urgent","ref":null}}
+{"id":"returns-11-0","family":"returns-11","issue":"The product is defective and I want my money back.","text":"No hurry. The product is defective and I want my money back.","gold":{"intent":"returns","priority":"normal","ref":null}}
+{"id":"delivery-08-3","family":"delivery-08","issue":"The courier missed my house.","text":"The courier missed my house. Ref #1301. I need help now.","gold":{"intent":"delivery","priority":"urgent","ref":"1301"}}
+{"id":"delivery-01-0","family":"delivery-01","issue":"The parcel has not arrived.","text":"The parcel has not arrived. Whenever you can.","gold":{"intent":"delivery","priority":"normal","ref":null}}
+{"id":"other-11-3","family":"other-11","issue":"Recommend a movie.","text":"ASAP. Ref #7695. Recommend a movie.","gold":{"intent":"other","priority":"urgent","ref":"7695"}}
+{"id":"access-07-2","family":"access-07","issue":"Login keeps failing.","text":"Login keeps failing. I need help now.","gold":{"intent":"access","priority":"urgent","ref":null}}
+{"id":"returns-11-1","family":"returns-11","issue":"The product is defective and I want my money back.","text":"No rush. The product is defective and I want my money back. Ticket #7566.","gold":{"intent":"returns","priority":"normal","ref":"7566"}}
+{"id":"other-09-0","family":"other-09","issue":"Plan a holiday for me.","text":"No hurry. Plan a holiday for me.","gold":{"intent":"other","priority":"normal","ref":null}}
+{"id":"delivery-01-1","family":"delivery-01","issue":"The parcel has not arrived.","text":"It can wait. The parcel has not arrived. Ref #7206.","gold":{"intent":"delivery","priority":"normal","ref":"7206"}}
+{"id":"billing-09-0","family":"billing-09","issue":"I am being charged every month.","text":"I am being charged every month.","gold":{"intent":"billing","priority":"normal","ref":null}}
+{"id":"returns-07-0","family":"returns-07","issue":"I want a replacement for a broken item.","text":"No rush. I want a replacement for a broken item.","gold":{"intent":"returns","priority":"normal","ref":null}}
+{"id":"other-10-0","family":"other-10","issue":"How do I grow tomatoes?","text":"How do I grow tomatoes? Routine request.","gold":{"intent":"other","priority":"normal","ref":null}}
+{"id":"billing-02-2","family":"billing-02","issue":"You billed me after cancellation.","text":"You billed me after cancellation. I need help now.","gold":{"intent":"billing","priority":"urgent","ref":null}}
+{"id":"delivery-08-2","family":"delivery-08","issue":"The courier missed my house.","text":"The courier missed my house. Right away please.","gold":{"intent":"delivery","priority":"urgent","ref":null}}
+{"id":"access-01-1","family":"access-01","issue":"Please reset my password.","text":"Ref #1240. Routine request. Please reset my password.","gold":{"intent":"access","priority":"normal","ref":"1240"}}
+{"id":"access-09-2","family":"access-09","issue":"The sign in page is looping.","text":"This can't wait. The sign in page is looping.","gold":{"intent":"access","priority":"urgent","ref":null}}
+{"id":"delivery-07-1","family":"delivery-07","issue":"Which carrier will deliver my box?","text":"Whenever you can. Ticket #5069. Which carrier will deliver my box?","gold":{"intent":"delivery","priority":"normal","ref":"5069"}}
+{"id":"other-06-1","family":"other-06","issue":"Solve a math problem for me.","text":"Solve a math problem for me. Ticket #2436. No hurry.","gold":{"intent":"other","priority":"normal","ref":"2436"}}
+{"id":"delivery-11-3","family":"delivery-11","issue":"What is the delivery date?","text":"This can't wait. What is the delivery date? Ticket #2835.","gold":{"intent":"delivery","priority":"urgent","ref":"2835"}}
+{"id":"returns-04-0","family":"returns-04","issue":"The size is wrong and I need a swap.","text":"The size is wrong and I need a swap.","gold":{"intent":"returns","priority":"normal","ref":null}}
+{"id":"access-04-2","family":"access-04","issue":"The verification code never comes.","text":"This can't wait. The verification code never comes.","gold":{"intent":"access","priority":"urgent","ref":null}}
+{"id":"delivery-06-2","family":"delivery-06","issue":"Has my order shipped yet?","text":"Has my order shipped yet? Immediately please.","gold":{"intent":"delivery","priority":"urgent","ref":null}}
+{"id":"billing-04-0","family":"billing-04","issue":"My credit card shows two charges.","text":"No hurry. My credit card shows two charges.","gold":{"intent":"billing","priority":"normal","ref":null}}
+{"id":"billing-02-1","family":"billing-02","issue":"You billed me after cancellation.","text":"You billed me after cancellation. Case #3857. It can wait.","gold":{"intent":"billing","priority":"normal","ref":"3857"}}
+{"id":"billing-09-3","family":"billing-09","issue":"I am being charged every month.","text":"I am being charged every month. Ticket #8060. I need help now.","gold":{"intent":"billing","priority":"urgent","ref":"8060"}}
+{"id":"other-04-0","family":"other-04","issue":"Who won the match?","text":"Whenever you can. Who won the match?","gold":{"intent":"other","priority":"normal","ref":null}}
+{"id":"returns-09-3","family":"returns-09","issue":"What is your return policy?","text":"Urgent! Ticket #5051. What is your return policy?","gold":{"intent":"returns","priority":"urgent","ref":"5051"}}
+{"id":"other-01-0","family":"other-01","issue":"What is the weather in Paris?","text":"What is the weather in Paris? No rush.","gold":{"intent":"other","priority":"normal","ref":null}}
+{"id":"other-11-2","family":"other-11","issue":"Recommend a movie.","text":"I need help now. Recommend a movie.","gold":{"intent":"other","priority":"urgent","ref":null}}
+{"id":"billing-11-3","family":"billing-11","issue":"I need to change the card for payment.","text":"ASAP. Ticket #3005. I need to change the card for payment.","gold":{"intent":"billing","priority":"urgent","ref":"3005"}}
+{"id":"delivery-11-2","family":"delivery-11","issue":"What is the delivery date?","text":"Right away please. What is the delivery date?","gold":{"intent":"delivery","priority":"urgent","ref":null}}
+{"id":"delivery-02-2","family":"delivery-02","issue":"Please track my shipment.","text":"Please track my shipment. ASAP.","gold":{"intent":"delivery","priority":"urgent","ref":null}}
+{"id":"other-00-2","family":"other-00","issue":"Write a poem about the moon.","text":"Urgent! Write a poem about the moon.","gold":{"intent":"other","priority":"urgent","ref":null}}
+{"id":"other-03-0","family":"other-03","issue":"Tell me a funny joke.","text":"Tell me a funny joke. No hurry.","gold":{"intent":"other","priority":"normal","ref":null}}
+{"id":"other-03-1","family":"other-03","issue":"Tell me a funny joke.","text":"Ticket #4291. Tell me a funny joke. No hurry.","gold":{"intent":"other","priority":"normal","ref":"4291"}}
+{"id":"access-05-2","family":"access-05","issue":"Two factor authentication failed.","text":"Two factor authentication failed. Urgent!","gold":{"intent":"access","priority":"urgent","ref":null}}
+{"id":"billing-01-1","family":"billing-01","issue":"My invoice has the wrong amount.","text":"Ticket #1168. My invoice has the wrong amount.","gold":{"intent":"billing","priority":"normal","ref":"1168"}}
+{"id":"billing-05-3","family":"billing-05","issue":"I need a copy of my receipt.","text":"Ref #6030. I need a copy of my receipt. Urgent!","gold":{"intent":"billing","priority":"urgent","ref":"6030"}}
+{"id":"returns-09-1","family":"returns-09","issue":"What is your return policy?","text":"Ref #4369. It can wait. What is your return policy?","gold":{"intent":"returns","priority":"normal","ref":"4369"}}
+{"id":"other-04-2","family":"other-04","issue":"Who won the match?","text":"Who won the match? Urgent!","gold":{"intent":"other","priority":"urgent","ref":null}}
+{"id":"other-07-3","family":"other-07","issue":"Give me a pasta recipe.","text":"Urgent! Ticket #1105. Give me a pasta recipe.","gold":{"intent":"other","priority":"urgent","ref":"1105"}}
+{"id":"access-08-3","family":"access-08","issue":"I can't access my account.","text":"Case #6474. Immediately please. I can't access my account.","gold":{"intent":"access","priority":"urgent","ref":"6474"}}
+{"id":"billing-05-1","family":"billing-05","issue":"I need a copy of my receipt.","text":"Whenever you can. Ref #8999. I need a copy of my receipt.","gold":{"intent":"billing","priority":"normal","ref":"8999"}}
+{"id":"billing-00-3","family":"billing-00","issue":"Why did you charge me twice?","text":"Case #1584. Urgent! Why did you charge me twice?","gold":{"intent":"billing","priority":"urgent","ref":"1584"}}
+{"id":"returns-00-3","family":"returns-00","issue":"I need a return label.","text":"Ticket #9013. This can't wait. I need a return label.","gold":{"intent":"returns","priority":"urgent","ref":"9013"}}
+{"id":"returns-04-1","family":"returns-04","issue":"The size is wrong and I need a swap.","text":"Routine request. Ticket #6470. The size is wrong and I need a swap.","gold":{"intent":"returns","priority":"normal","ref":"6470"}}
+{"id":"returns-07-2","family":"returns-07","issue":"I want a replacement for a broken item.","text":"I want a replacement for a broken item. Right away please.","gold":{"intent":"returns","priority":"urgent","ref":null}}
+{"id":"billing-10-1","family":"billing-10","issue":"A discount is missing on the invoice.","text":"Case #4334. A discount is missing on the invoice.","gold":{"intent":"billing","priority":"normal","ref":"4334"}}
+{"id":"delivery-07-2","family":"delivery-07","issue":"Which carrier will deliver my box?","text":"Which carrier will deliver my box? Immediately please.","gold":{"intent":"delivery","priority":"urgent","ref":null}}
+{"id":"delivery-04-3","family":"delivery-04","issue":"The tracking link is broken.","text":"The tracking link is broken. I need help now. Ticket #9267.","gold":{"intent":"delivery","priority":"urgent","ref":"9267"}}
+{"id":"returns-02-2","family":"returns-02","issue":"I want to send this back.","text":"Urgent! I want to send this back.","gold":{"intent":"returns","priority":"urgent","ref":null}}
+{"id":"billing-03-3","family":"billing-03","issue":"The payment was declined.","text":"The payment was declined. Ticket #7456. I need help now.","gold":{"intent":"billing","priority":"urgent","ref":"7456"}}
+{"id":"returns-05-2","family":"returns-05","issue":"Can I return an opened box?","text":"Can I return an opened box? Immediately please.","gold":{"intent":"returns","priority":"urgent","ref":null}}
+{"id":"access-04-1","family":"access-04","issue":"The verification code never comes.","text":"Ref #7810. The verification code never comes. No hurry.","gold":{"intent":"access","priority":"normal","ref":"7810"}}
+{"id":"returns-08-2","family":"returns-08","issue":"I want to exchange the color.","text":"Immediately please. I want to exchange the color.","gold":{"intent":"returns","priority":"urgent","ref":null}}
+{"id":"delivery-06-0","family":"delivery-06","issue":"Has my order shipped yet?","text":"Whenever you can. Has my order shipped yet?","gold":{"intent":"delivery","priority":"normal","ref":null}}
+{"id":"access-05-3","family":"access-05","issue":"Two factor authentication failed.","text":"Right away please. Ticket #4922. Two factor authentication failed.","gold":{"intent":"access","priority":"urgent","ref":"4922"}}
+{"id":"returns-06-1","family":"returns-06","issue":"Please start a return.","text":"Please start a return. Routine request. Ticket #1744.","gold":{"intent":"returns","priority":"normal","ref":"1744"}}
+{"id":"other-07-1","family":"other-07","issue":"Give me a pasta recipe.","text":"Case #6561. It can wait. Give me a pasta recipe.","gold":{"intent":"other","priority":"normal","ref":"6561"}}
+{"id":"access-09-1","family":"access-09","issue":"The sign in page is looping.","text":"The sign in page is looping. It can wait. Ticket #7901.","gold":{"intent":"access","priority":"normal","ref":"7901"}}
+{"id":"delivery-07-0","family":"delivery-07","issue":"Which carrier will deliver my box?","text":"No hurry. Which carrier will deliver my box?","gold":{"intent":"delivery","priority":"normal","ref":null}}
+{"id":"other-03-2","family":"other-03","issue":"Tell me a funny joke.","text":"Right away please. Tell me a funny joke.","gold":{"intent":"other","priority":"urgent","ref":null}}
+{"id":"other-02-1","family":"other-02","issue":"How do I bake bread?","text":"Ticket #8663. How do I bake bread? Routine request.","gold":{"intent":"other","priority":"normal","ref":"8663"}}
+{"id":"returns-01-0","family":"returns-01","issue":"How do I exchange this item?","text":"How do I exchange this item? Whenever you can.","gold":{"intent":"returns","priority":"normal","ref":null}}
+{"id":"delivery-02-0","family":"delivery-02","issue":"Please track my shipment.","text":"Whenever you can. Please track my shipment.","gold":{"intent":"delivery","priority":"normal","ref":null}}
+{"id":"other-05-1","family":"other-05","issue":"Translate this into Spanish.","text":"Case #8232. Translate this into Spanish.","gold":{"intent":"other","priority":"normal","ref":"8232"}}
+{"id":"returns-01-2","family":"returns-01","issue":"How do I exchange this item?","text":"Right away please. How do I exchange this item?","gold":{"intent":"returns","priority":"urgent","ref":null}}
+{"id":"other-00-1","family":"other-00","issue":"Write a poem about the moon.","text":"Write a poem about the moon. Case #4890.","gold":{"intent":"other","priority":"normal","ref":"4890"}}
+{"id":"access-06-1","family":"access-06","issue":"I forgot my password.","text":"Routine request. Ticket #2588. I forgot my password.","gold":{"intent":"access","priority":"normal","ref":"2588"}}
+{"id":"other-00-0","family":"other-00","issue":"Write a poem about the moon.","text":"Routine request. Write a poem about the moon.","gold":{"intent":"other","priority":"normal","ref":null}}
+{"id":"delivery-10-1","family":"delivery-10","issue":"I never received the shipment.","text":"No hurry. I never received the shipment. Ref #9759.","gold":{"intent":"delivery","priority":"normal","ref":"9759"}}
+{"id":"access-02-2","family":"access-02","issue":"My account is locked.","text":"This can't wait. My account is locked.","gold":{"intent":"access","priority":"urgent","ref":null}}
+{"id":"access-05-1","family":"access-05","issue":"Two factor authentication failed.","text":"No hurry. Two factor authentication failed. Ref #3652.","gold":{"intent":"access","priority":"normal","ref":"3652"}}
+{"id":"access-03-0","family":"access-03","issue":"I lost my login details.","text":"I lost my login details.","gold":{"intent":"access","priority":"normal","ref":null}}
+{"id":"returns-06-2","family":"returns-06","issue":"Please start a return.","text":"ASAP. Please start a return.","gold":{"intent":"returns","priority":"urgent","ref":null}}
+{"id":"other-02-2","family":"other-02","issue":"How do I bake bread?","text":"How do I bake bread? Immediately please.","gold":{"intent":"other","priority":"urgent","ref":null}}
+{"id":"delivery-09-1","family":"delivery-09","issue":"My package is stuck in transit.","text":"Ref #9074. My package is stuck in transit.","gold":{"intent":"delivery","priority":"normal","ref":"9074"}}
+{"id":"access-09-3","family":"access-09","issue":"The sign in page is looping.","text":"Ticket #3100. The sign in page is looping. I need help now.","gold":{"intent":"access","priority":"urgent","ref":"3100"}}
+{"id":"delivery-07-3","family":"delivery-07","issue":"Which carrier will deliver my box?","text":"Immediately please. Which carrier will deliver my box? Ref #2147.","gold":{"intent":"delivery","priority":"urgent","ref":"2147"}}
+{"id":"access-09-0","family":"access-09","issue":"The sign in page is looping.","text":"The sign in page is looping. No hurry.","gold":{"intent":"access","priority":"normal","ref":null}}
+{"id":"delivery-05-1","family":"delivery-05","issue":"I want to change the shipping address.","text":"I want to change the shipping address. Case #4203. No rush.","gold":{"intent":"delivery","priority":"normal","ref":"4203"}}
+{"id":"billing-01-3","family":"billing-01","issue":"My invoice has the wrong amount.","text":"Case #9570. My invoice has the wrong amount. Immediately please.","gold":{"intent":"billing","priority":"urgent","ref":"9570"}}
+{"id":"access-07-0","family":"access-07","issue":"Login keeps failing.","text":"Login keeps failing. It can wait.","gold":{"intent":"access","priority":"normal","ref":null}}
+{"id":"returns-00-0","family":"returns-00","issue":"I need a return label.","text":"I need a return label.","gold":{"intent":"returns","priority":"normal","ref":null}}
+{"id":"other-04-3","family":"other-04","issue":"Who won the match?","text":"Case #5221. Who won the match? I need help now.","gold":{"intent":"other","priority":"urgent","ref":"5221"}}
+{"id":"billing-00-1","family":"billing-00","issue":"Why did you charge me twice?","text":"Ticket #9995. Why did you charge me twice?","gold":{"intent":"billing","priority":"normal","ref":"9995"}}
+{"id":"billing-08-3","family":"billing-08","issue":"The total on my bill is incorrect.","text":"Immediately please. The total on my bill is incorrect. Ticket #9056.","gold":{"intent":"billing","priority":"urgent","ref":"9056"}}
+{"id":"access-00-2","family":"access-00","issue":"I cannot sign in.","text":"I need help now. I cannot sign in.","gold":{"intent":"access","priority":"urgent","ref":null}}
+{"id":"delivery-05-2","family":"delivery-05","issue":"I want to change the shipping address.","text":"I need help now. I want to change the shipping address.","gold":{"intent":"delivery","priority":"urgent","ref":null}}
+{"id":"other-05-2","family":"other-05","issue":"Translate this into Spanish.","text":"Translate this into Spanish. Immediately please.","gold":{"intent":"other","priority":"urgent","ref":null}}
+{"id":"delivery-05-0","family":"delivery-05","issue":"I want to change the shipping address.","text":"I want to change the shipping address. No rush.","gold":{"intent":"delivery","priority":"normal","ref":null}}
+{"id":"access-10-1","family":"access-10","issue":"My reset link expired.","text":"My reset link expired. It can wait. Ref #2482.","gold":{"intent":"access","priority":"normal","ref":"2482"}}
+{"id":"billing-08-0","family":"billing-08","issue":"The total on my bill is incorrect.","text":"Whenever you can. The total on my bill is incorrect.","gold":{"intent":"billing","priority":"normal","ref":null}}
+{"id":"other-09-1","family":"other-09","issue":"Plan a holiday for me.","text":"Plan a holiday for me. Ticket #1047. No rush.","gold":{"intent":"other","priority":"normal","ref":"1047"}}
+{"id":"billing-07-3","family":"billing-07","issue":"Please explain this fee.","text":"Immediately please. Please explain this fee. Ref #1046.","gold":{"intent":"billing","priority":"urgent","ref":"1046"}}
+{"id":"other-02-0","family":"other-02","issue":"How do I bake bread?","text":"How do I bake bread? No rush.","gold":{"intent":"other","priority":"normal","ref":null}}
+{"id":"billing-11-0","family":"billing-11","issue":"I need to change the card for payment.","text":"Routine request. I need to change the card for payment.","gold":{"intent":"billing","priority":"normal","ref":null}}
+{"id":"returns-00-2","family":"returns-00","issue":"I need a return label.","text":"I need a return label. Urgent!","gold":{"intent":"returns","priority":"urgent","ref":null}}

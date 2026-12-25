@@ -1,0 +1,14 @@
+{
+  "dev": {
+    "seed": 4107,
+    "count": 64,
+    "sha256": "6247c2a87742ac5fe5ff19289d340f31c4727284e762b8ac934041d3185bcf34",
+    "version": 1
+  },
+  "holdout": {
+    "seed": 93219,
+    "count": 192,
+    "sha256": "1fe55ab7dd9e4a9503b7b3216228fd5129e270e4dc71e795ab316459a0397e51",
+    "version": 1
+  }
+}
